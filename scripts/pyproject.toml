@@ -1,8 +1,7 @@
 [project]
-name = "hello"
+name = "typst-figures"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
+readme = "../README.md"
 requires-python = ">=3.13"
 dependencies = ["drawsvg>=2.4.0", "termcolor>=3.1.0", "watchdog>=6.0.0"]
 

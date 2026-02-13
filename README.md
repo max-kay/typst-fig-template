@@ -8,3 +8,5 @@ Using `python scripts/main.py compile` the figures are generated once.
 Using `python scripts/main.py watch` the file `figs.py` is watched for changes.
 `./compile` combines both compilation commands.
 `./watch` is used for kitty and opens a new tab to watch the figures.
+
+LICENSE: WTFPL
