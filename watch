@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# Get the absolute path of the directory where 'watch' is located
+PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+# Launch a new tab and run the Python script in the FIRST window
+# (The --cwd flag ensures the scripts find your files)
+kitty @ launch --type=tab --tab-title "Watchers" --cwd "$PROJECT_ROOT" \
+    "$PROJECT_ROOT/scripts/.venv/bin/python" "$PROJECT_ROOT/scripts/main.py" watch
+
+# Launch the Typst panel as a split in that same tab
+kitty @ launch --type=window --cwd "$PROJECT_ROOT" \
+    typst watch main.typ report.pdf
